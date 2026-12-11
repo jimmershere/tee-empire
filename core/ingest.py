@@ -42,7 +42,7 @@ SPEC_SUFFIX = ".empirespec.json"
 # Drops whose stem/prompt mention one of these get circle-cropped to a sphere
 # (no square edges) before upload. Override with EMPIRE_CIRCULAR_DROP=1 (force on
 # for every drop) or =0 (force off).
-_CIRCULAR_KEYWORDS = ("local81", "logo", "sphere", "badge", "roundel")
+_CIRCULAR_KEYWORDS = ("local81", "shiftmule", "logo", "sphere", "badge", "roundel")
 
 
 def _wants_circular(stem: str, prompt: str) -> bool:

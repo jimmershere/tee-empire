@@ -81,7 +81,7 @@ python3 -m empire watch --brand earl_biggers --live
 
 - **Image extensions:** `.png .jpg .jpeg .webp`  •  **Prompt extensions:** `.txt .md .prompt`
 - Processed source files move to `inbox/processed/<timestamp>/`.
-- Circular logo trim is auto-applied for keyword drops (`logo`, `local81`, …) or forced with `EMPIRE_CIRCULAR_DROP=1`.
+- Circular logo trim is auto-applied for keyword drops (`logo`, `local81`, `shiftmule`, …) or forced with `EMPIRE_CIRCULAR_DROP=1`.
 
 ### The default bundle
 
