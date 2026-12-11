@@ -31,7 +31,7 @@ pass on pop-os. `python3 -m empire brands` lists `earl_biggers`, `madd_hatchery`
 The workspace rule is *never `rsync --delete` toward the host that holds the only
 copy*. For tee-empire there is no "only copy": GitHub holds it. So:
 
-- **Do not** add `/app/tee-empire` to `poplab/local81/playbooks/fleet-sync.yml`.
+- **Do not** add `/app/tee-empire` to `poplab/shiftmule/playbooks/fleet-sync.yml`.
 - Each host runs `git clone https://github.com/jimmershere/tee-empire.git /app/tee-empire`
   and `git pull`. Divergence is visible and recoverable; rsync divergence is not.
 
@@ -88,7 +88,7 @@ is already transparent. `scripts/publish_merch_draft.py` avoids it entirely.
 
 `.env` is gitignored (`.gitignore:1`) and now mode 600. The repo is **public** —
 per `CLAUDE.md`, a key in the history is an incident, not a cleanup task. The
-local81 rsync scope already excludes `.env`; keep it that way.
+shiftmule rsync scope already excludes `.env`; keep it that way.
 
 Only `PRINTIFY_API_KEY` is needed to create drafts. Etsy keys are not required —
 drafts never touch Etsy.

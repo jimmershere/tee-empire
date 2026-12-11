@@ -296,7 +296,7 @@ def circular_trim(image_bytes: bytes, *, pad_ratio: float = 0.02,
     Trims inward from the canvas edges to the logo's OUTER border, then multiplies
     in an antialiased circular alpha mask sized to that border (plus a hairline
     epsilon so the outermost ring isn't shaved) so the corners vanish but the whole
-    logo survives. Used for logo drops (e.g. local81) whose Printify print image
+    logo survives. Used for logo drops (e.g. local81, shiftmule) whose Printify print image
     must read as a round badge. No-op if Pillow is unavailable.
     """
     if not _PIL_AVAILABLE:

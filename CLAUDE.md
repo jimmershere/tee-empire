@@ -114,7 +114,7 @@ fix** — raise it, don't patch it.
 | TE-6c | Clone on quasimodo too, or leave pop-os as the only working host? No GPU need either way. |
 | TE-7 | Should Northern Michigan merch reuse this pipeline as another brand? (= NMM-6) |
 | ~~TE-9~~ | **CLOSED 2026-09-27** — apparel stays on Printify; Tapstitch dropped, so there is no second connector to collide with `core/etsy.py`. |
-| ~~TE-10~~ | **ANSWERED 2026-09-23** — "we have no connection to nor dependency to floor2 or .206". `core/mission_control.py`, the `mc-publish`/`mc-poll`/`mc-open` commands, the `--no-publish` flags and the `.local81` sync scope are all removed. `empire gate` (`core/local_approval.py`) is now the only approval gate. |
+| ~~TE-10~~ | **ANSWERED 2026-09-23** — "we have no connection to nor dependency to floor2 or .206". `core/mission_control.py`, the `mc-publish`/`mc-poll`/`mc-open` commands, the `--no-publish` flags and the `.shiftmule` sync scope are all removed. `empire gate` (`core/local_approval.py`) is now the only approval gate. |
 
 ## Constraints (inherited — non-negotiable)
 
